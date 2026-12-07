@@ -1,5 +1,6 @@
 <!-- ── Header ─────────────────────────────────────────────────────────── -->
 <p align="center">
+  <img width="100%" src="assets/banner.jpg" alt="banner" />
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=gradient&text=Hi%2C%20I%27m%20Ackenieo&fontSize=44&fontColor=ffffff&fontAlignY=30&animation=fadeIn" alt="Ackenieo" />
 </p>
 
